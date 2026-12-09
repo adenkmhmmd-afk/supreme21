@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Editorial streetwear showcase tentang Supreme.">
+  <title>SUPREME — Streetwear Culture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"><span>NEW YORK / STREET CULTURE</span><span>EST. 1994</span></div>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Supreme home">SUPREME<span>®</span></a>
+    <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#about">ABOUT</a><a href="#gallery">GALLERY</a><a href="#video">VIDEO</a>
+    </nav>
+    <a class="header-cta" href="#gallery">EXPLORE THE DROP <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="red-dot"></span> THE CULTURE OF STREETWEAR</p>
+        <h1>BUILT ON<br><span>THE STREETS.</span></h1>
+        <p class="hero-desc">Lebih dari sekadar pakaian. Streetwear adalah bahasa, komunitas, dan cara mengekspresikan diri.</p>
+        <a class="button button-red" href="#about">DISCOVER THE STORY <span>↘</span></a>
+      </div>
+      <div class="hero-art">
+        <div class="hero-frame">
+          <!-- Ganti hero.jpg dengan foto utama milikmu -->
+          <img src="assets/images/sweter.jpg" alt="Foto streetwear untuk hero" onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder')">
+          <span class="hero-stamp">DROP<br>YOUR<br>STYLE.</span>
+          <span class="frame-index">01 / 04</span>
+        </div>
+        <div class="vertical-note">AUTHENTIC STREET CULTURE — SINCE 1994</div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 — 04</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Streetwear ticker">
+      <div class="ticker-track"><span>SUPREME CULTURE ✳ STREETWEAR ✳ NEW YORK ✳ SKATEBOARDING ✳</span><span>SUPREME CULTURE ✳ STREETWEAR ✳ NEW YORK ✳ SKATEBOARDING ✳</span></div>
+    </section>
+
+    <section class="about section-pad" id="about">
+      <div class="section-kicker">01 / THE BACKGROUND</div>
+      <div class="about-grid">
+        <div><p class="eyebrow">A NAME THAT BECAME A CULTURE</p><h2>NOT JUST<br>A <span>LOGO.</span></h2></div>
+        <div class="about-text">
+          <p class="lead">Supreme adalah brand streetwear yang lahir di Lafayette Street, New York City, pada tahun 1994.</p>
+          <p>Berawal sebagai toko yang dekat dengan komunitas skateboard, Supreme berkembang menjadi salah satu nama paling berpengaruh dalam budaya streetwear. Identitasnya lekat dengan skateboarding, musik, seni, kolaborasi, dan rilisan terbatas.</p>
+          <p>Gaya Supreme dikenal berani dan sederhana: grafis kuat, referensi budaya pop, serta pendekatan yang terasa dekat dengan komunitas kreatif.</p>
+          <div class="fact-row"><div><strong>1994</strong><span>FOUNDED</span></div><div><strong>NYC</strong><span>ORIGIN</span></div><div><strong>SKATE</strong><span>ROOTS</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section section-pad" id="gallery">
+      <div class="section-heading">
+        <div><div class="section-kicker">02 / VISUAL ARCHIVE</div><h2>THE <span>GALLERY.</span></h2></div>
+        <p>Masukkan foto outfit, koleksi, campaign, atau detail item favoritmu.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-card tall"><img src="assets/images/sweter1.jpg" alt="Foto streetwear 1" onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder')"><figcaption><span>01</span> STREET UNIFORM</figcaption></figure>
+        <figure class="gallery-card"><img src="assets/images/sweter2.jpg" alt="Foto streetwear 2" onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder')"><figcaption><span>02</span> DAILY ROTATION</figcaption></figure>
+        <figure class="gallery-card"><img src="assets/images/sweter3.jpg" alt="Foto streetwear 3" onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder')"><figcaption><span>03</span> DETAIL CULTURE</figcaption></figure>
+        <figure class="gallery-card wide"><img src="assets/images/sweter4.jpg" alt="Foto streetwear 4" onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder')"><figcaption><span>04</span> THE COMMUNITY</figcaption></figure>
+      </div>
+      <p class="small-note">Tips: tambahkan foto lain dengan menduplikasi elemen <code>figure.gallery-card</code> di index.html.</p>
+    </section>
+
+    <section class="video-section section-pad" id="video">
+      <div class="section-heading">
+        <div><div class="section-kicker">03 / MOVING IMAGE</div><h2>WATCH THE<br><span>MOVEMENT.</span></h2></div>
+        <p>Satu video untuk menangkap energi, gaya, dan atmosfer streetwear.</p>
+      </div>
+      <div class="video-frame">
+        <video controls playsinline poster="assets/images/video-poster.jpg">
+          <source src="assets/vidio/vidio.mp4" type="video/mp4">
+          Browser kamu tidak mendukung video HTML5.
+        </video>
+        <div class="video-label">SUPREME — VISUAL FILE / 001</div>
+      </div>
+      <p class="small-note">Taruh videomu di <code>assets/video/</code> dengan nama <code>supreme-video.mp4</code>.</p>
+    </section>
+
+    <section class="closing">
+      <p class="eyebrow">STAY TRUE TO YOUR STYLE</p>
+      <h2>THE STREETS<br>ARE <span>YOUR CANVAS.</span></h2>
+      <a class="button button-light" href="#home">BACK TO TOP ↑</a>
+    </section>
+  </main>
+
+  <footer><a class="logo footer-logo" href="#home">SUPREME<span>®</span></a><p>Fan-made editorial concept. Not affiliated with Supreme.</p><span>© <span id="year"></span> — STREET CULTURE ARCHIVE</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
